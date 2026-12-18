@@ -677,7 +677,130 @@ footer .logo { color: var(--accent); }
 
 /* SELECTION */
 ::selection { background: rgba(233,69,96,0.3); color: var(--text); }
-```css
+
+
+/* KAGGLE SECTION */
+
+#kaggle {
+  background: var(--bg2);
+}
+
+.kaggle-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 32px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.kaggle-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(32, 181, 103, 0.4);
+}
+
+.kaggle-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.kaggle-platform {
+  font-family: var(--display);
+  font-size: 25px;
+  font-weight: 800;
+  color: #20b567;
+}
+
+.kaggle-top p,
+.kaggle-description {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.kaggle-status {
+  color: #20b567;
+  border: 1px solid rgba(32,181,103,.3);
+  padding: 7px 12px;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.kaggle-description {
+  margin: 25px 0;
+  max-width: 700px;
+}
+
+.kaggle-results {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.kaggle-result {
+  background: var(--surface2);
+  padding: 22px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.kaggle-result strong {
+  color: #20b567;
+  font-family: var(--display);
+  font-size: 27px;
+}
+
+.kaggle-result span {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.kaggle-badges {
+  margin-top: 30px;
+}
+
+.kaggle-badges h3 {
+  font-family: var(--display);
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.kaggle-badge-image {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.kaggle-link {
+  display: inline-block;
+  margin-top: 25px;
+  color: #20b567;
+  text-decoration: none;
+  font-size: 11px;
+  border-bottom: 1px solid #20b567;
+  padding-bottom: 7px;
+}
+
+.kaggle-link:hover {
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .kaggle-results {
+    grid-template-columns: 1fr;
+  }
+
+  .kaggle-card {
+    padding: 20px;
+  }
+}
+
 /* ============================= */
 /* PROJECTS & INTERNSHIP */
 /* ============================= */
@@ -988,11 +1111,11 @@ footer .logo { color: var(--accent); }
 
   <div class="hero-stats">
     <div class="stat-card">
-      <div class="num">400<span>+</span></div>
+      <div class="num">500<span>+</span></div>
       <div class="label">LC Problems</div>
     </div>
     <div class="stat-card">
-      <div class="num">1569</div>
+      <div class="num">1,727</div>
       <div class="label">Contest Rating</div>
     </div>
     <div class="stat-card">
@@ -1124,23 +1247,23 @@ footer .logo { color: var(--accent); }
       <div class="profile-url">leetcode.com/u/20_Rishabh_06</div>
       <div class="stats-row">
         <div class="stat-item">
-          <div class="stat-num">470+</div>
+          <div class="stat-num">500+</div>
           <div class="stat-label">Solved</div>
         </div>
         <div class="stat-item">
-          <div class="stat-num">1674</div>
+          <div class="stat-num">1,727</div>
           <div class="stat-label">Rating</div>
         </div>
         <div class="stat-item">
-          <div class="stat-num">239,632</div>
+          <div class="stat-num">220,256</div>
           <div class="stat-label">Rank</div>
         </div>
         <div class="stat-item">
-          <div class="stat-num">141,514</div>
+          <div class="stat-num">108,884/895,773</div>
           <div class="stat-label">Global Ranking</div>
         </div>
         <div class="stat-item">
-          <div class="stat-num">2349 (WC504)</div>
+          <div class="stat-num">964 (WC531)</div>
           <div class="stat-label">best contest ranking</div>
         </div>
       </div>
@@ -1175,6 +1298,65 @@ footer .logo { color: var(--accent); }
       </a>
     </div>
 
+  </div>
+</section>
+
+
+<!-- KAGGLE SECTION -->
+<section id="kaggle">
+  <div class="section-header reveal">
+    <span class="section-num">04</span>
+    <h2 class="section-title">Kaggle & Machine Learning</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="kaggle-card reveal">
+    <div class="kaggle-top">
+      <div>
+        <div class="kaggle-platform">Kaggle</div>
+        <p>Machine Learning Competitions & Data Science</p>
+      </div>
+      <span class="kaggle-status">ACTIVE</span>
+    </div>
+
+    <p class="kaggle-description">
+      Exploring real-world datasets, experimenting with machine
+      learning algorithms, and participating in Kaggle competitions
+      to strengthen my skills in predictive modelling and data science.
+    </p>
+
+    <div class="kaggle-results">
+      <div class="kaggle-result">
+        <strong>92.18%</strong>
+        <span>Airline Passenger Satisfaction</span>
+      </div>
+      <div class="kaggle-result">
+        <strong>76.79%</strong>
+        <span>Titanic</span>
+      </div>
+      <div class="kaggle-result">
+        <strong>70.38%</strong>
+        <span>Spaceship Titanic</span>
+      </div>
+    </div>
+
+    <div class="kaggle-badges">
+      <h3>My Kaggle Badges</h3>
+      <img
+        src="assets/kaggle-badges.png"
+        alt="Kaggle profile badges"
+        class="kaggle-badge-image"
+      />
+    </div>
+
+    <a
+      href="https://www.kaggle.com/rishabh33trivedi"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="kaggle-link"
+    >
+      Explore Kaggle Profile →
+    </a>
   </div>
 </section>
 
@@ -1276,37 +1458,38 @@ footer .logo { color: var(--accent); }
       <div class="project-number">02</div>
 
       <div class="project-content">
-        <div class="project-type">BACKEND · QUEUE MANAGEMENT · AI · REAL-WORLD PROBLEM</div>
+        <div class="project-type">BACKEND · ML · AI · REAL-WORLD PROBLEM</div>
 
-        <h3 class="project-title">Smart Queue Management System</h3>
+        <h3 class="project-title">FoodSaver</h3>
 
         <p class="project-description">
-          (still in progress)
-          A scalable queue-management platform designed to reduce waiting
-          time and improve service efficiency. Users can join queues digitally,
-          receive queue updates and track their position without physically
-          waiting in line.
+          ### FoodSaver | AI-Powered Food Surplus Prediction & Redistribution
+
+FoodSaver is an AI-powered food management platform designed to minimize food waste in hostel messes through machine learning and structured surplus redistribution. It uses a regression model to predict leftover food quantities based on factors such as food type, meal schedule, expected attendance and prepared quantity. Built with Python, FastAPI, MySQL and React, the platform provides an end-to-end workflow for managing food items, tracking meal consumption, generating ML predictions and recording actual leftovers. It also includes a surplus management system with human safety verification, recipient organization management and quantity-based redistribution tracking. The goal is to transform food management from guesswork into a data-driven process while making surplus food easier to manage and redistribute.
         </p>
 
         <div class="project-tags">
           <span>Python</span>
           <span>FastAPI</span>
-          <span>MongoDB</span>
-          <span>Flutter</span>
-          <span>REST API</span>
+          <span>Food Sustainability</span>
+          <span>EDA</span>
+          <span>Machine Learning</span>
+          <span>MySQL</span>
+          <span>React</span> 
+          <span>Scikit-learn</span> 
         </div>
 
         <div class="project-actions">
-          <p>
+          <!-- <p>
             STILL IN PROGRESS
-          </p>
-          <!-- <a href="" target="_blank" class="project-link">
-            GitHub <span>↗</span> -->
+          </p> -->
+          <a href="" target="_blank" class="project-link">
+            GitHub <span>↗</span>
           </a>
 
-          <!-- <a href="________" target="_blank" class="project-link secondary">
+          <a href="________" target="_blank" class="project-link secondary">
             Live Demo <span>↗</span> 
-          </a> -->
+          </a>
         </div>
       </div>
     </div>
@@ -1549,6 +1732,13 @@ The project combines unsupervised learning (K-Means Clustering) with supervised 
         <div>
           <span class="contact-label">Github</span>
           <span class="contact-value">Rishabhtrivedi9g-pixal</span>
+        </div>
+      </a>
+      <a href="https://www.kaggle.com/rishabh33trivedi" target="_blank" class="contact-item">
+        <span class="contact-icon">🐈‍⬛</span>
+        <div>
+          <span class="contact-label">Kaggle</span>
+          <span class="contact-value">rishabh33trivedi</span>
         </div>
       </a>
     </div>
